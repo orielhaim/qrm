@@ -1,0 +1,9 @@
+[package]
+name = "qrm-vm"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+qrm-core = { workspace = true, default-features = false }
+[features]
+default = ["std"]
+std = ["qrm-core/std"]

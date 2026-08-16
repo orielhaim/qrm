@@ -1,0 +1,10 @@
+# crates/qrm-cm/Cargo.toml
+[package]
+name = "qrm-cm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+default = ["std"]
+std = []

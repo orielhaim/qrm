@@ -1,0 +1,14 @@
+# crates/qrm-codec/Cargo.toml
+[package]
+name = "qrm-codec"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+qrm-core = { workspace = true, default-features = false }
+qrm-cm   = { workspace = true, default-features = false }
+
+[features]
+default = ["std"]
+std = ["qrm-core/std", "qrm-cm/std"]

@@ -1,0 +1,19 @@
+[package]
+name = "qrm-rdo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+qrm-core = { workspace = true, features = ["std"] }
+qrm-cm = { workspace = true, features = ["std"] }
+qrm-codec = { workspace = true, features = ["std"] }
+qrm-grammar = { workspace = true }
+qrm-vm = { workspace = true }
+qrm-fit = { workspace = true }
+qrm-qr = { workspace = true }
+rayon.workspace = true
+
+[dev-dependencies]
+qrm-analyze = { workspace = true }

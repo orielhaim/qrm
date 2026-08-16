@@ -1,0 +1,11 @@
+[package]
+name = "qrm-fit"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+qrm-core = { workspace = true, features = ["std"] }
+qrm-vm = { workspace = true }
+qrm-analyze = { workspace = true }
+rayon.workspace = true
+rand.workspace = true
+rand_chacha.workspace = true

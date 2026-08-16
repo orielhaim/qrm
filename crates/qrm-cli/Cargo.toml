@@ -1,0 +1,24 @@
+[package]
+name = "qrm-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "qrm"
+path = "src/main.rs"
+
+[dependencies]
+qrm-core = { workspace = true, features = ["std"] }
+qrm-cm = { workspace = true, features = ["std"] }
+qrm-codec = { workspace = true, features = ["std"] }
+qrm-vm = { workspace = true }
+qrm-qr = { workspace = true }
+qrm-analyze = { workspace = true }
+qrm-grammar = { workspace = true }
+qrm-fit = { workspace = true }
+qrm-rdo = { workspace = true }
+clap = { workspace = true }
+anyhow.workspace = true
+hound.workspace = true

@@ -1,0 +1,53 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.97"
+authors = ["oriel"]
+
+[workspace.dependencies]
+qrm-core = { path = "crates/qrm-core", default-features = false }
+qrm-cm = { path = "crates/qrm-cm", default-features = false }
+qrm-codec = { path = "crates/qrm-codec", default-features = false }
+qrm-vm = { path = "crates/qrm-vm", default-features = false }
+qrm-qr = { path = "crates/qrm-qr" }
+qrm-analyze = { path = "crates/qrm-analyze" }
+qrm-grammar = { path = "crates/qrm-grammar" }
+qrm-fit = { path = "crates/qrm-fit" }
+qrm-rdo = { path = "crates/qrm-rdo" }
+
+clap = { version = "4.6", features = ["derive"] }
+anyhow = "1"
+thiserror = "2"
+rayon = "1.10"
+hound = "3.5"
+midly = "0.5"
+realfft = "3.4"
+rustfft = "6.2"
+symphonia = { version = "0.5", features = ["all-codecs", "all-formats"] }
+sha2 = "0.10"
+cmaes = "0.2"
+qrcode = "0.14"
+rqrr = "0.10"
+image = "0.25"
+smallvec = "1"
+indexmap = "2"
+bitvec = "1"
+fixedbitset = "0.5"
+ordered-float = "5"
+rand = "0.9"
+rand_chacha = "0.9"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+[profile.release-decoder]
+inherits = "release"
+opt-level = "z"
+strip = true
